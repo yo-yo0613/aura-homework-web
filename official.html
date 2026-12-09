@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="zh-TW" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,7 +14,7 @@
   </style>
 </head>
 <body class="min-h-screen flex flex-col">
-  <!-- Wix 風格頂部品牌導覽列 -->
+  <!-- 頂部品牌導覽列 -->
   <header class="border-b border-white/10 bg-black/80 backdrop-blur-md sticky top-0 z-50">
     <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
       <div class="flex items-center gap-3">
@@ -24,10 +24,11 @@
           <span class="hidden sm:inline-block ml-2 text-xs text-slate-400 border-l border-white/15 pl-2">盡情在我，讓演講自由發揮</span>
         </div>
       </div>
-      <nav class="hidden md:flex items-center gap-8 text-sm text-slate-300 font-medium">
+      <nav class="hidden md:flex items-center gap-7 text-sm text-slate-300 font-medium">
         <a href="#features" class="hover:text-sky-400 transition">核心優勢</a>
         <a href="#modes" class="hover:text-sky-400 transition">簡報/滑鼠雙模</a>
         <a href="#prototype" class="hover:text-sky-400 transition">實機研發</a>
+        <a href="#team" class="hover:text-sky-400 transition">團隊介紹</a>
         <a href="#pricing" class="hover:text-sky-400 transition">規格與預購</a>
       </nav>
       <div class="flex items-center gap-3">
@@ -38,13 +39,13 @@
     </div>
   </header>
 
-  <!-- Hero 主視覺區 -->
-  <section class="relative overflow-hidden py-16 sm:py-24 border-b border-white/10">
+  <!-- Hero 主視覺與核心優勢區 (#features) -->
+  <section id="features" class="relative overflow-hidden py-16 sm:py-24 border-b border-white/10 scroll-mt-20">
     <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
       <div class="lg:col-span-7 space-y-6">
         <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-500/10 border border-sky-400/30 text-sky-300 text-xs font-semibold">
           <span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
-          2026 全新雙模穿戴式微手勢控制器 · 簡報翻頁 ＋ 傾斜游標 Pointer
+          2026 雙模穿戴式微手勢控制器 · 簡報翻頁 ＋ 傾斜游標 Pointer
         </div>
         <h1 class="text-4xl sm:text-6xl font-black tracking-tight leading-tight">
           把換頁與游標控制，<br>
@@ -52,37 +53,45 @@
         </h1>
         <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-xl">
           你上台拿著麥克風與教具示範時，是否也恨不得多一隻手？<br>
-          <strong>【慧演 HuiYan】</strong>以半指彈性穿戴結合六軸姿態感測與食指微捏致能，讓你不需放下手中展品，微轉手腕即刻流暢控場。
+          <strong>【慧演 HuiYan】</strong>以半指彈性穿戴結合六軸姿態感測與食指微捏致能，讓你不需放下手中展品，微轉手腕即可流暢控場。
         </p>
         <div class="flex flex-wrap items-center gap-4 pt-2">
           <a href="#pricing" class="px-7 py-3.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-black text-sm shadow-lg shadow-sky-500/25 transition">
-            立即早鳥預購 NT$ 890 起
+            查看產品方案 NT$ 890 起
           </a>
           <a href="https://line.me/R/ti/p/@532luens" target="_blank" class="px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-white font-semibold text-sm transition">
             預約 15 分鐘實機試用
           </a>
         </div>
-        <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/10 text-center sm:text-left">
-          <div>
-            <div class="text-2xl font-black text-amber-400">65.5%</div>
-            <div class="text-xs text-slate-400">講者首選半指手套型態</div>
+        <div class="pt-6 border-t border-white/10 space-y-3">
+          <div class="grid grid-cols-3 gap-4 text-center sm:text-left">
+            <div>
+              <div class="text-2xl font-black text-amber-400">57.4%</div>
+              <div class="text-xs text-slate-400">曾遇他人代翻時機不準確</div>
+            </div>
+            <div>
+              <div class="text-2xl font-black text-sky-400">31.8%</div>
+              <div class="text-xs text-slate-400">受訪者偏好手套式控制器</div>
+            </div>
+            <div>
+              <div class="text-2xl font-black text-emerald-400">70.3%</div>
+              <div class="text-xs text-slate-400">具明確或條件式試用意願</div>
+            </div>
           </div>
-          <div>
-            <div class="text-2xl font-black text-sky-400">&lt; 15ms</div>
-            <div class="text-xs text-slate-400">BLE 無線超低延遲響應</div>
-          </div>
-          <div>
-            <div class="text-2xl font-black text-emerald-400">93.1%</div>
-            <div class="text-xs text-slate-400">受訪講者具明確購買意願</div>
+          <div class="text-[11px] text-slate-500">
+            * 資料來源：慧演團隊市場需求調查（n=148）
           </div>
         </div>
       </div>
       <div class="lg:col-span-5">
         <div class="relative rounded-3xl overflow-hidden border border-white/15 shadow-2xl bg-black">
-          <img src="assets/glove_hero.jpg" alt="慧演 HuiYan 穿戴式微手勢簡報控制器" class="w-full h-auto object-cover">
+          <span class="absolute top-3 right-3 z-10 px-2.5 py-1 rounded-md bg-black/75 border border-white/15 text-[11px] text-slate-300 font-medium">
+            產品設計概念示意
+          </span>
+          <img src="assets/glove_hero.jpg" alt="慧演 HuiYan 穿戴式微手勢簡報控制器（產品設計概念示意）" class="w-full h-auto object-cover">
           <div class="absolute bottom-4 left-4 right-4 bg-black/80 backdrop-blur-md border border-white/10 rounded-2xl p-4 flex items-center justify-between">
             <div>
-              <div class="text-xs text-sky-400 font-bold">微捏致能防誤觸專利架構</div>
+              <div class="text-xs text-sky-400 font-bold">自主設計防誤觸架構</div>
               <div class="text-sm font-bold text-white">按住才接受轉腕指令・放開即停止</div>
             </div>
             <span class="px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 border border-amber-400/30 text-xs font-bold">雙模支援</span>
@@ -92,8 +101,8 @@
     </div>
   </section>
 
-  <!-- 雙模操作與三大痛點閉合 -->
-  <section id="modes" class="py-16 border-b border-white/10 bg-slate-950/60">
+  <!-- 雙模操作與防誤觸機制 (#modes) -->
+  <section id="modes" class="py-16 border-b border-white/10 bg-slate-950/60 scroll-mt-20">
     <div class="max-w-6xl mx-auto px-6 space-y-10">
       <div class="text-center space-y-2">
         <div class="text-xs font-bold tracking-widest uppercase text-sky-400">DUAL-MODE INTERACTION</div>
@@ -109,42 +118,101 @@
         <div class="p-6 rounded-2xl bg-sky-950/40 border border-sky-400/40 space-y-3">
           <div class="w-10 h-10 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center font-black">02</div>
           <h3 class="text-lg font-bold text-white">滑鼠游標模式 (Pointer)</h3>
-          <p class="text-xs text-slate-300 leading-relaxed">長按按鍵 3 秒即刻切換！透過手腕前後左右微傾直覺引導螢幕游標（Pointer）指點細節，搭配單擊左鍵、雙擊右鍵互動。</p>
+          <p class="text-xs text-slate-300 leading-relaxed">長按按鍵 3 秒切換，透過手腕前後左右微傾直覺引導螢幕游標（Pointer）指點細節，搭配單擊左鍵、雙擊右鍵互動。</p>
         </div>
         <div class="p-6 rounded-2xl bg-white/5 border border-white/10 space-y-3">
           <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-black">03</div>
-          <h3 class="text-lg font-bold text-white">100% 防誤觸與中立恢復</h3>
-          <p class="text-xs text-slate-300 leading-relaxed">未按壓時自然揮手、拿麥克風或操作教具皆完全忽略動作；內建 500ms 候選窗與自動中立姿態恢復機制，回腕絕不誤翻頁。</p>
+          <h3 class="text-lg font-bold text-white">微捏致能防誤觸與中立恢復</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">未按壓食指鍵時不觸發翻頁指令；內建 500ms 候選窗、回腕鎖定與自動中立姿態恢復機制，降低自然手抖動與回腕造成的誤觸風險。</p>
         </div>
       </div>
+    </div>
+  </section>
 
-      <!-- 兩支實測 MP4 影片與三代硬體迭代實錄 -->
+  <!-- 最新實機研發進度 (#prototype) -->
+  <section id="prototype" class="py-16 border-b border-white/10 scroll-mt-20">
+    <div class="max-w-6xl mx-auto px-6 space-y-8">
+      <div class="text-center space-y-2">
+        <div class="text-xs font-bold tracking-widest uppercase text-amber-400">PROTOTYPE &amp; HARDWARE PROGRESS</div>
+        <h2 class="text-3xl font-black">從桌面麵包板到穿戴上身實測：最新硬體研發進度</h2>
+        <p class="text-sm text-slate-400">持續依課堂回饋優化穿戴安全性、固定結構與抗抖動感測演算法</p>
+      </div>
+
       <div class="p-6 rounded-2xl bg-slate-900/80 border border-sky-400/30 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-        <div class="lg:col-span-7">
+        <div class="lg:col-span-7 space-y-4">
           <img src="proto_4stage_grid.jpg" alt="慧演三代硬體與兩支實測影片演進" class="rounded-xl border border-white/10 w-full shadow-lg">
+          <div class="grid grid-cols-2 gap-4">
+            <div class="rounded-xl overflow-hidden border border-white/10 bg-black/50">
+              <img src="assets/proto_current.jpg" alt="最新 ESP32-C3 與 MPU-6050 原型機" class="w-full h-36 object-cover">
+              <div class="p-2.5 text-[11px] text-slate-300">最新 ESP32-C3 + MPU-6050 實機原型</div>
+            </div>
+            <div class="rounded-xl overflow-hidden border border-white/10 bg-black/50">
+              <img src="assets/video_1117_landscape.jpg" alt="塑膠絕緣包覆與穿戴固定束帶實測" class="w-full h-36 object-cover">
+              <div class="p-2.5 text-[11px] text-slate-300">塑膠絕緣包覆與穿戴固定束帶實機測試</div>
+            </div>
+          </div>
         </div>
         <div class="lg:col-span-5 space-y-4">
-          <span class="px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold">PROTOTYPE &amp; VIDEO MILESTONES</span>
-          <h3 class="text-2xl font-black text-white">從桌面麵包板到穿戴上身實測（落實指導老師回饋）</h3>
+          <span class="px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold">PROTOTYPE MILESTONES</span>
+          <h3 class="text-2xl font-black text-white">最新結構安全與感測穩定性強化</h3>
           <p class="text-xs text-slate-300 leading-relaxed">
-            針對指導老師建議：<span class="text-amber-300 font-semibold">「手勢應更自然，建議參考使用平板與手機的習慣姿勢決定控制方式：上下頁、放大縮小、pointer」</span>，團隊於 11/17 完成韌體模組化重構與穿戴實測（<code class="text-sky-300">進度.mp4</code>）：
+            針對指導老師建議「手勢應更自然，參考使用平板與手機的習慣姿勢（上下頁、放大縮小、pointer）」，團隊持續推進韌體模組化與穿戴結構改良：
           </p>
-          <ul class="text-xs text-slate-300 space-y-2">
-            <li>✅ <b>自然翻腕放寬至 150° (<code class="text-sky-300">Gesture.cpp</code>)</b>：符合人體工學自然轉腕，左旋下一頁、右旋上一頁，回腕 LOCKOUT 絕不誤觸。</li>
-            <li>✅ <b>傾斜游標 Pointer (<code class="text-amber-300">TiltMouse.cpp</code>)</b>：手腕微傾 4°~25° 平滑控制螢幕游標，最高 800 HID counts/s，點擊自動抑制位移。</li>
-            <li>✅ <b>雙鍵仲裁與配對 (<code class="text-emerald-300">PairButton.cpp</code>)</b>：GPIO3 支援單擊、雙擊與長按 3 秒切模式；GPIO6 長按 2 秒開啟 BLE 配對窗口。</li>
+          <ul class="text-xs text-slate-300 space-y-2.5">
+            <li class="flex items-start gap-2"><span class="text-emerald-400 font-bold">✓</span><span><b>新增塑膠絕緣包覆</b>：保護電路模組並避免皮膚直接接觸焊點，提升穿戴安全性。</span></li>
+            <li class="flex items-start gap-2"><span class="text-emerald-400 font-bold">✓</span><span><b>新增穿戴固定束帶</b>：強化手背主控底座固定，減少演講手勢揮動時的位移。</span></li>
+            <li class="flex items-start gap-2"><span class="text-emerald-400 font-bold">✓</span><span><b>優化感測判斷機制</b>：調整角速度門檻與中立恢復邏輯，降低自然手抖動影響（<code class="text-sky-300">Gesture.cpp</code> / <code class="text-amber-300">TiltMouse.cpp</code>）。</span></li>
+            <li class="flex items-start gap-2"><span class="text-sky-400 font-bold">↻</span><span><b>持續穩定性測試中</b>：目前正持續進行長時間穿戴穩定性與情境誤觸測試，並依實測結果微調參數。</span></li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 價格與預購方案 -->
-  <section id="pricing" class="py-16">
+  <!-- 團隊介紹區塊 (#team) -->
+  <section id="team" class="py-16 border-b border-white/10 bg-slate-950/60 scroll-mt-20">
     <div class="max-w-6xl mx-auto px-6 space-y-10">
       <div class="text-center space-y-2">
-        <div class="text-xs font-bold tracking-widest uppercase text-amber-400">PRICING &amp; PRE-ORDER</div>
-        <h2 class="text-3xl font-black">透明親民定價，專為教學與商務講者而生</h2>
+        <div class="text-xs font-bold tracking-widest uppercase text-emerald-400">OUR TEAM</div>
+        <h2 class="text-3xl font-black">國立臺北科技大學跨領域研發團隊</h2>
+        <p class="text-sm text-slate-400">整合硬體電路、嵌入式韌體、互動設計與商業營運，推動產品從原型走向落地</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl bg-white/5 border border-sky-400/30 space-y-3">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-500/15 text-sky-300 text-xs font-bold">
+            <i data-lucide="cpu" class="w-3.5 h-3.5"></i> 硬體組
+          </div>
+          <h3 class="text-lg font-bold text-white">林益守、許展賢</h3>
+          <p class="text-xs text-slate-400">分子科學與工程系・電機工程系</p>
+          <p class="text-xs text-slate-300 leading-relaxed">負責 ESP32-C3 與 MPU-6050 硬體電路整合、塑膠絕緣包覆防護、穿戴固定束帶結構設計與供電安全測試。</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-white/5 border border-amber-400/30 space-y-3">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 text-amber-300 text-xs font-bold">
+            <i data-lucide="code-2" class="w-3.5 h-3.5"></i> 軟體組
+          </div>
+          <h3 class="text-lg font-bold text-white">劉家豪、李承祐</h3>
+          <p class="text-xs text-slate-400">電資學士班・互動設計系</p>
+          <p class="text-xs text-slate-300 leading-relaxed">負責 BLE HID 簡報/游標雙模韌體、抗手抖動演算法、微捏致能人機互動體驗設計及官方網站建置。</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-white/5 border border-emerald-400/30 space-y-3">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-300 text-xs font-bold">
+            <i data-lucide="megaphone" class="w-3.5 h-3.5"></i> 行銷組
+          </div>
+          <h3 class="text-lg font-bold text-white">劉芯妤</h3>
+          <p class="text-xs text-slate-400">經營管理系</p>
+          <p class="text-xs text-slate-300 leading-relaxed">負責市場需求問卷調查（n=148）、商業模式與財務規劃、LINE 官方帳號（@532luens）私域導流與試用接洽。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 價格與預購方案 (#pricing) -->
+  <section id="pricing" class="py-16 scroll-mt-20">
+    <div class="max-w-6xl mx-auto px-6 space-y-10">
+      <div class="text-center space-y-2">
+        <div class="text-xs font-bold tracking-widest uppercase text-amber-400">PRICING &amp; RESERVATION</div>
+        <h2 class="text-3xl font-black">產品規劃方案，專為教學與商務講者設計</h2>
+        <p class="text-xs text-slate-400">目前售價為初步定價規劃（待團隊確認最終定價），歡迎透過 LINE 預約實機體驗</p>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
         <div class="p-6 rounded-2xl bg-white/5 border border-white/10 flex flex-col justify-between space-y-6">
@@ -154,25 +222,25 @@
             <div class="text-3xl font-black text-white pt-2">NT$ 890 <span class="text-xs font-normal text-slate-400">/ 套 (BOM成本 $340)</span></div>
             <p class="text-xs text-slate-400 pt-2">含 ESP32-C3 主控、MPU-6050 六軸感測、食指微動按鍵、BLE 簡報/滑鼠雙模韌體與透氣半指套。</p>
           </div>
-          <a href="https://line.me/R/ti/p/@532luens" target="_blank" class="w-full py-3 rounded-xl bg-white/10 hover:bg-white/20 text-center text-xs font-bold transition">透過 LINE 預約訂購</a>
+          <a href="https://line.me/R/ti/p/@532luens" target="_blank" class="w-full py-3 rounded-xl bg-white/10 hover:bg-white/20 text-center text-xs font-bold transition">透過 LINE 洽詢預約</a>
         </div>
         <div class="p-6 rounded-2xl bg-gradient-to-b from-sky-950/60 to-slate-900 border-2 border-sky-400 flex flex-col justify-between space-y-6 shadow-xl">
           <div class="space-y-2">
-            <span class="px-2.5 py-0.5 rounded-full bg-sky-400 text-slate-950 text-xs font-black">最受歡迎旗艦款</span>
+            <span class="px-2.5 py-0.5 rounded-full bg-sky-400 text-slate-950 text-xs font-black">進階功能旗艦款</span>
             <h3 class="text-xl font-bold pt-1">FSR 壓力感測專業版</h3>
             <div class="text-3xl font-black text-sky-400 pt-2">NT$ 1,280 <span class="text-xs font-normal text-slate-400">/ 套 (BOM成本 $630)</span></div>
-            <p class="text-xs text-slate-300 pt-2">升級超薄 FSR 薄膜壓力感測器＋未來 XIAO 微型化與免驅動 USB Dongle 接收器支援，零按鍵阻力。</p>
+            <p class="text-xs text-slate-300 pt-2">規劃升級超薄 FSR 薄膜壓力感測器＋未來 XIAO 微型化與免驅動 USB Dongle 接收器支援。</p>
           </div>
-          <a href="https://line.me/R/ti/p/@532luens" target="_blank" class="w-full py-3 rounded-xl bg-sky-400 hover:bg-sky-300 text-slate-950 text-center text-xs font-black transition">立即搶先預購</a>
+          <a href="https://line.me/R/ti/p/@532luens" target="_blank" class="w-full py-3 rounded-xl bg-sky-400 hover:bg-sky-300 text-slate-950 text-center text-xs font-black transition">透過 LINE 預約試用</a>
         </div>
         <div class="p-6 rounded-2xl bg-white/5 border border-white/10 flex flex-col justify-between space-y-6">
           <div class="space-y-2">
             <span class="text-xs font-bold text-amber-400">專屬替換耗材 (LTV)</span>
-            <h3 class="text-xl font-bold">可拆洗抗菌透氣半指套</h3>
+            <h3 class="text-xl font-bold">可拆洗透氣半指套</h3>
             <div class="text-3xl font-black text-white pt-2">NT$ 150 <span class="text-xs font-normal text-slate-400">/ 件</span></div>
-            <p class="text-xs text-slate-400 pt-2">解決長時間 40-60 分鐘演講手汗與衛生需求，快拆式魔鬼氈結構，方便每季定期替換與清洗維護。</p>
+            <p class="text-xs text-slate-400 pt-2">因應長時間演講手汗與清潔需求，採快拆式魔鬼氈結構，方便定期替換與清洗維護。</p>
           </div>
-          <a href="https://line.me/R/ti/p/@532luens" target="_blank" class="w-full py-3 rounded-xl bg-white/10 hover:bg-white/20 text-center text-xs font-bold transition">加購替換配件</a>
+          <a href="https://line.me/R/ti/p/@532luens" target="_blank" class="w-full py-3 rounded-xl bg-white/10 hover:bg-white/20 text-center text-xs font-bold transition">透過 LINE 了解詳情</a>
         </div>
       </div>
     </div>
